@@ -149,6 +149,21 @@ Key decisions:
 - [x] ISC-84: GitHub Actions workflow for deployment
 - [x] ISC-85: AI models configured (kimi-k2.5, qwen3-coder, mistral-large-3)
 
+### Documentation
+- [x] ISC-86: Comprehensive README.md with setup instructions
+- [x] ISC-87: ARCHITECTURE.md - System architecture documentation
+- [x] ISC-88: API.md - Complete API documentation with examples
+- [x] ISC-89: CMS.md - Content Management System guide
+
+### CMS System
+- [x] ISC-90: Admin dashboard structure defined
+- [x] ISC-91: Post management (CRUD operations)
+- [x] ISC-92: Media management with upload/optimization
+- [x] ISC-93: Content workflow (draft → review → published)
+- [x] ISC-94: Version control for posts
+- [x] ISC-95: AI generation panel in CMS
+- [x] ISC-96: Webhook system for content events
+
 ## Decisions
 
 1. **AI Models Selection**: Configured best available models from Ollama Cloud:
